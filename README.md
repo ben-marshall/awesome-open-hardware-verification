@@ -52,6 +52,7 @@ when I get the time to remember how Github Pages works.
   - [riscv-formal](#riscv-formal)
 - [MCY](#mcy) - Testbench coverage tool.
 - [EBMC / CBMC](#ebmc--cbmc) (Model checker for C/C++ and hardware designs)
+- [Silicon-Verdict](https://github.com/nazeeh111/Silicon-Verdict) - Open arithmetic/DSP pre-silicon benchmark and paired IHP/iCEBreaker test harness checking whether RTL-to-GDS optimization rankings survive later stages.
 
 #### Simulation:
 
