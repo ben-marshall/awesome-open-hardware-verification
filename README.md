@@ -52,6 +52,7 @@ when I get the time to remember how Github Pages works.
   - [riscv-formal](#riscv-formal)
 - [MCY](#mcy) - Testbench coverage tool.
 - [EBMC / CBMC](#ebmc--cbmc) (Model checker for C/C++ and hardware designs)
+- [WireWitness](https://github.com/nazeeh111/WireWitness) - Compiles minimum-cost FPGA failure-detector triggers from RTL, or returns executions proving the chosen probes cannot separate failure from success.
 
 #### Simulation:
 
