@@ -116,6 +116,7 @@ when I get the time to remember how Github Pages works.
 - [Dan Gisselquist Formal Verification Blogs](#dan-gisselquist-formal-verification-blogs)
 - [Verification Gentleman Blog](#verification-gentleman-blog)
 - [Bits, Bytes and Gates](#bits-bytes-and-gates)
+- [ChipXpert Verification Tutorials](#chipxpert-verification-tutorials)
 
 ### Conferences:
 
@@ -600,6 +601,15 @@ random stimulus generation and verification / EDA generally.
 
 - Link: http://bitsbytesgates.blogspot.com/
 
+
+### ChipXpert Verification Tutorials
+
+A free, openly-readable set of SystemVerilog, UVM and functional-verification
+tutorials (testbench architecture, drivers and monitors, scoreboards,
+constrained-random stimulus, functional coverage and assertions), each with
+runnable code examples verified on open-source simulators (Icarus Verilog / Verilator).
+
+- Link: https://chipxpert.in/tutorials/systemverilog/
 
 ## Projects
 
