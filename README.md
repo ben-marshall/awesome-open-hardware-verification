@@ -74,6 +74,7 @@ when I get the time to remember how Github Pages works.
 #### Coverage:
 
 - [covered](#covered)
+- [Axiom](#axiom) - Mutation testing for cocotb testbenches
 
 #### Linting and Parsing:
 
@@ -215,6 +216,15 @@ as of the time of this writing, can be run with FOSS HDL simulators.
 - Link: https://github.com/chipsalliance/riscv-dv
 - License: Apache-2.0
 - Written In: SystemVerilog + UVM
+
+### Axiom
+
+Axiom plants one-line faults in a Verilog module, reruns its existing cocotb tests on each one, and lists the faults that the tests miss. Yosys sets aside faults that it can prove harmless.
+
+- Written In: Python
+- License: Apache-2.0
+- Supports: Verilog designs with cocotb 2 testbenches, simulated with Icarus Verilog
+- Link: https://github.com/meetbhadra701-cloud/Axiom
 
 ### covered
 
