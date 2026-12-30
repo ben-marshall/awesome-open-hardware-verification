@@ -57,6 +57,7 @@ when I get the time to remember how Github Pages works.
 
 - [Verilator](#verilator) - Verilog Simulator
 - [Icarus Verilog](#icarus-Verilog) - Icarus Verilog Simulator
+- [lvdSim](#lvdsim) - VHDL and Verilog simulator with a GUI
 
 #### Build Systems and Continuous Integration:
 
@@ -174,6 +175,19 @@ Z's).
 
 - Write testbenches in: Verilog, or use [cocotb](#cocotb).
 - Link: https://github.com/steveicarus/iverilog
+
+### lvdSim
+
+A VHDL and Verilog simulator with a desktop GUI: waveform viewer, source level
+debugger, memory viewer and Tcl console. The simulation kernel is a fork of
+[NVC](https://github.com/nickg/nvc). From a verification perspective it
+supports VHDL-2008 testbenches, PSL and common SystemVerilog concurrent
+assertions, and code coverage. UVM is not supported.
+
+- Written In: C++ / C
+- Write testbenches in: VHDL, Verilog and a subset of SystemVerilog
+- License: [GPL-3.0-or-later](https://github.com/giorgiodelmondo/lvdSim/blob/main/LICENSE)
+- Link: https://github.com/giorgiodelmondo/lvdSim
 
 ### LibreCores CI
 
