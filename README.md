@@ -61,6 +61,7 @@ when I get the time to remember how Github Pages works.
 #### Build Systems and Continuous Integration:
 
 - [LibreCores CI](#libreCores-ci)
+- [verilator5-ci-lite](#verilator5-ci-lite) - MIT-licensed Verilator 5 + cocotb CI starter with APB3 smoke tests, a zero-warning lint gate, and a C++ throughput benchmark.
 - [FuseSoc](#fusesoc) - Package manager and build abstraction tool for FPGA/ASIC development.
   - [fsva](#fsva) - FuseSoC Verification Automation
 
@@ -182,6 +183,13 @@ Z's).
 - Currently under development at the time of writing (Dec 2018)
 - Aims to allow automation of testing for hardware designs. Think "Travis for hardware".
 - Link: https://www.librecores.org/static/librecores-ci
+
+### verilator5-ci-lite
+
+MIT-licensed Verilator 5 + cocotb CI starter with APB3 smoke tests, a zero-warning lint gate, and a C++ throughput benchmark.
+
+- License: MIT
+- Link: https://github.com/bikabun09/verilator5-ci-lite
 
 ## AAPG
 
